@@ -5,12 +5,12 @@ Sempre fui fascinado por entender a lógica por trás da tecnologia. Hoje, vivo 
 ### 🛠 Tecnologias
 
 <div style="display: flex; gap: 10px;">
-  <img src="https://jsdelivr.net" width="45" height="45" alt="Java" />
-  <img src="https://jsdelivr.net" width="45" height="45" alt="Android" />
-  <img src="https://jsdelivr.net" width="45" height="45" alt="Android Studio" />
-  <img src="https://jsdelivr.net" width="45" height="45" alt="Git" />
-  <img src="https://jsdelivr.net" width="45" height="45" alt="GitHub" style="background-color: white; border-radius: 50%;" />
-</div>
+  <img src="https://github.com/user-attachments/assets/68669655-d3e8-4430-9d56-713e45aceb25" width="45" height="45" alt="Java" />
+  <img src="https://github.com/user-attachments/assets/cc7aa5cd-14a0-40f3-9d1b-ae9fec7d14ee" width="45" height="45" alt="Android Studio" />
+  <img src="https://github.com/user-attachments/assets/124332cf-bb84-4179-b850-28b71382f2f2" width="45" height="45" alt="Git" />
+  <img src="https://github.com/user-attachments/assets/c4c5b2b1-c23f-4c41-a426-e4ede165c8c7" width="45" height="45"
+    alt="GitHub" style="background-color: white; border-radius: 50%;" />
+
 
 ### 📁 Projetos
 
