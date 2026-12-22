@@ -16,7 +16,7 @@ Sempre fui fascinado por entender a lógica por trás da tecnologia. Hoje, vivo 
 
 * 🎰 [Projeto_Slotmachine_AndroidStudio](https://github.comhttps://github.com/silvio480-dotcom/Projeto_Slotmachine_AndroidStudio) — Aplicação Android nativa desenvolvida em Java utilizando arquitetura Orientada a Objetos (POO).
 * ☕ [Curso-Java-POO](https://github.com/silvio480-dotcom/Curso-Java-POO) — Repositório de estudos e exercícios práticos de Programação Orientada a Objetos em Java.
-* 💻 [CursoJava]([https://github.com](https://github.com/silvio480-dotcom/CursoJava) — Fundamentos da linguagem Java e lógica de programação.
+* 💻 [CursoJava](https://github.com/silvio480-dotcom/CursoJava) — Fundamentos da linguagem Java e lógica de programação.
 
 ### 📫 Contato
 
