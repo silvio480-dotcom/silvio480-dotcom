@@ -1,16 +1,23 @@
-## Hi there 👋
+# Olá, eu sou o Silvio 👋
 
-<!--
-**silvio480-dotcom/silvio480-dotcom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sempre fui fascinado por entender a lógica por trás da tecnologia. Hoje, vivo essa paixão na prática estudando Java e construindo minha base em desenvolvimento de software com foco e constância.
 
-Here are some ideas to get you started:
+### 🛠 Tecnologias
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div style="display: flex; gap: 10px;">
+  <img src="https://jsdelivr.net" width="45" height="45" alt="Java" />
+  <img src="https://jsdelivr.net" width="45" height="45" alt="Android" />
+  <img src="https://jsdelivr.net" width="45" height="45" alt="Android Studio" />
+  <img src="https://jsdelivr.net" width="45" height="45" alt="Git" />
+  <img src="https://jsdelivr.net" width="45" height="45" alt="GitHub" style="background-color: white; border-radius: 50%;" />
+</div>
+
+### 📁 Projetos
+
+* 🎰 [Projeto_Slotmachine_AndroidStudio](https://github.com) — Aplicação Android nativa desenvolvida em Java utilizando arquitetura Orientada a Objetos (POO).
+* ☕ [Curso-Java-POO](https://github.com) — Repositório de estudos e exercícios práticos de Programação Orientada a Objetos em Java.
+* 💻 [CursoJava](https://github.com) — Fundamentos da linguagem Java e lógica de programação.
+
+### 📫 Contato
+
+[LinkedIn](https://linkedin.com) • silviox480@gmail.com
